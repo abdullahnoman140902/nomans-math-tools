@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://math-tools-f29d9d.netlify.app/sitemap.xml
